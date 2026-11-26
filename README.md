@@ -1,4 +1,4 @@
-# Japanese Universities — Difficulty Rank Prediction 🎓
+# Japanese Universities — Difficulty Rank Prediction 
 
 مشروع تعلم آلة (Machine Learning) للتنبؤ بمستوى صعوبة القبول (Difficulty Rank) للجامعات اليابانية اعتمادًا على بياناتها، مع تجربة ومقارنة عدة خوارزميات تصنيف مختلفة.
 
